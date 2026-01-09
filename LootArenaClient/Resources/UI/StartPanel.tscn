@@ -1,0 +1,84 @@
+[gd_scene load_steps=5 format=3 uid="uid://cf7kjfq7jryta"]
+
+[ext_resource type="PackedScene" uid="uid://drn8jmra5evvj" path="res://Resources/Prefabs/CharactersAni/AxeWarrior.tscn" id="2_ytocy"]
+[ext_resource type="PackedScene" uid="uid://djgwgp58shkwp" path="res://Resources/Prefabs/CharactersAni/Fighter.tscn" id="3_4urxw"]
+[ext_resource type="PackedScene" uid="uid://cej0wxn78br1a" path="res://Resources/Prefabs/CharactersAni/DragonWarrior.tscn" id="4_d2epb"]
+[ext_resource type="PackedScene" uid="uid://dkw3fh8kn7ifb" path="res://Resources/Prefabs/CharactersAni/Magic.tscn" id="5_d2epb"]
+
+[node name="StartPanel" type="Panel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 35.0
+offset_right = 570.0
+offset_bottom = 116.0
+theme_override_font_sizes/font_size = 72
+text = "掠夺竞技场"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = 20.0
+offset_right = 160.0
+offset_bottom = 132.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="TStartButton" type="Button" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "开始游戏"
+
+[node name="TSettingButton" type="Button" parent="VBoxContainer2"]
+layout_mode = 2
+text = "游戏设置"
+
+[node name="TExitButton" type="Button" parent="VBoxContainer2"]
+layout_mode = 2
+text = "结束游戏"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 403.0
+offset_top = 152.0
+offset_right = 483.0
+offset_bottom = 192.0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Control" type="Control" parent="HBoxContainer"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="Warrior" parent="HBoxContainer/Control" instance=ExtResource("2_ytocy")]
+
+[node name="Control2" type="Control" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="DragonWarrior" parent="HBoxContainer/Control2" instance=ExtResource("4_d2epb")]
+scale = Vector2(2, 2)
+
+[node name="Control3" type="Control" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="Fighter" parent="HBoxContainer/Control3" instance=ExtResource("3_4urxw")]
+
+[node name="Control4" type="Control" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="Magic" parent="HBoxContainer/Control4" instance=ExtResource("5_d2epb")]

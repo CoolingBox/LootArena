@@ -1,0 +1,97 @@
+[
+  {
+	"Id": "10004",
+	"Name": "体质不同",
+	"Desc": "人与人的体质不能一概而论_____",
+	"TeamType": "3",
+	"SkillTargetNum": "1",
+	"SkillTargetType": "1",
+	"SkillDamageType": "1",
+	"SkillCalculateType": "1",
+	"SkillCalculatValue": "0",
+	"SkillReleaseType": "3",
+	"SkillChance": "100",
+	"SkillAcc": "0",
+	"SkillLimit": "0",
+	"SkillRepeatChance": "0",
+	"SkillRepeatLimit": "1",
+	"SkillTriggerTime": "1",
+	"SkillAdd": [
+	  "1",
+	  "2",
+      "3"
+	]
+  },
+  {
+	"Id": "10003",
+	"Name": "极度愤怒",
+	"Desc": "我曾在极度愤怒的情况下____",
+	"TeamType": "2",
+	"SkillTargetNum": "1",
+	"SkillTargetType": "1",
+	"SkillDamageType": "1",
+	"SkillCalculateType": "1",
+	"SkillCalculatValue": "5",
+	"SkillReleaseType": "2",
+	"SkillChance": "0",
+	"SkillAcc": "3",
+	"SkillLimit": "0",
+	"SkillRepeatChance": "0",
+	"SkillRepeatLimit": "1",
+	"SkillTriggerTime": "1",
+	"SkillAdd": [
+	  "1",
+	  "2",
+      "4"
+	]
+  },
+  {
+	"Id": "10001",
+	"Name": "普通攻击",
+	"Desc": "平平无奇的攻击",
+	"TeamType": "2",
+	"SkillTargetNum": "1",
+	"SkillTargetType": "1",
+	"SkillDamageType": "1",
+	"SkillCalculateType": "1",
+	"SkillCalculatValue": "100",
+	"SkillReleaseType": "1",
+	"SkillChance": "100",
+	"SkillAcc": "0",
+	"SkillLimit": "0",
+	"SkillRepeatChance": "0",
+	"SkillRepeatLimit": "1",
+	"SkillTriggerTime": "1",
+	"SkillAdd": [
+	  "1",
+	  "2",
+      "5"
+	]
+  },
+  {
+	"Id": "10002",
+	"Name": "滑铲",
+	"Desc": "我一个滑铲,就将老虎____",
+	"TeamType": "2",
+	"SkillTargetNum": "1",
+	"SkillTargetType": "1",
+	"SkillDamageType": "1",
+	"SkillCalculateType": "1",
+	"SkillCalculatValue": "50",
+	"SkillReleaseType": "1",
+	"SkillChance": "20",
+	"SkillAcc": "0",
+	"SkillLimit": "0",
+	"SkillRepeatChance": "0",
+	"SkillRepeatLimit": "1",
+	"SkillTriggerTime": "1",
+	"SkillAdd": [
+	  "1",
+	  "2",
+      "6"
+	]
+  },
+  {
+	"Id": "10005"
+  }
+]
