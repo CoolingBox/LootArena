@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.ComponentModel;
 using Godot;
 using TinyFramework;
@@ -16,14 +17,15 @@ public partial class SelectMapPanel:BasePanel
 	private void Refresh()
 	{
 		//获取关卡配置
-		
+		List<MapConfig> mapConfigs = ConfigManager.GetAll<MapConfig>();
 
-		for (int i = 0; i < 20; i++)
+		foreach (MapConfig mapConfig in mapConfigs)
 		{
 			BaseButtonItem item = LoadItem<BaseButtonItem>();
-			item._TitemButton.Text=i.ToString();
+			item._TitemButton.Text=mapConfig.LevelName;
 			dragScroll.AddContent(item);
 		}
+		
 		
 		//获取当前进度
 		//显示

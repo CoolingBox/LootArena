@@ -1,9 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cf7kjfq7jryta"]
-
-[ext_resource type="PackedScene" uid="uid://drn8jmra5evvj" path="res://Resources/Prefabs/CharactersAni/AxeWarrior.tscn" id="2_ytocy"]
-[ext_resource type="PackedScene" uid="uid://djgwgp58shkwp" path="res://Resources/Prefabs/CharactersAni/Fighter.tscn" id="3_4urxw"]
-[ext_resource type="PackedScene" uid="uid://cej0wxn78br1a" path="res://Resources/Prefabs/CharactersAni/DragonWarrior.tscn" id="4_d2epb"]
-[ext_resource type="PackedScene" uid="uid://dkw3fh8kn7ifb" path="res://Resources/Prefabs/CharactersAni/Magic.tscn" id="5_d2epb"]
+[gd_scene format=3 uid="uid://cf7kjfq7jryta"]
 
 [node name="StartPanel" type="Panel"]
 anchors_preset = 15
@@ -51,34 +46,3 @@ text = "游戏设置"
 [node name="TExitButton" type="Button" parent="VBoxContainer2"]
 layout_mode = 2
 text = "结束游戏"
-
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
-layout_mode = 0
-offset_left = 403.0
-offset_top = 152.0
-offset_right = 483.0
-offset_bottom = 192.0
-theme_override_constants/separation = 10
-alignment = 1
-
-[node name="Control" type="Control" parent="HBoxContainer"]
-custom_minimum_size = Vector2(50, 0)
-layout_mode = 2
-
-[node name="Warrior" parent="HBoxContainer/Control" instance=ExtResource("2_ytocy")]
-
-[node name="Control2" type="Control" parent="HBoxContainer"]
-layout_mode = 2
-
-[node name="DragonWarrior" parent="HBoxContainer/Control2" instance=ExtResource("4_d2epb")]
-scale = Vector2(2, 2)
-
-[node name="Control3" type="Control" parent="HBoxContainer"]
-layout_mode = 2
-
-[node name="Fighter" parent="HBoxContainer/Control3" instance=ExtResource("3_4urxw")]
-
-[node name="Control4" type="Control" parent="HBoxContainer"]
-layout_mode = 2
-
-[node name="Magic" parent="HBoxContainer/Control4" instance=ExtResource("5_d2epb")]

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Godot;
 using TinyFramework;
 
@@ -9,7 +10,10 @@ public partial class StartPanel:BasePanel
 		_TStartButton.Pressed += OnStartButtonPressed;
 		_TSettingButton.Pressed += OnSettingButtonPressed;
 		_TExitButton.Pressed += OnExitButtonPressed;
+
 		
+		MapConfig mapConfig = ConfigManager.GetOne<MapConfig>(10011);
+		GD.Print(mapConfig.LevelName);
 		//AudioManager.PlayBGM("healing01.mp3");
 	}
 
